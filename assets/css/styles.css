@@ -1,0 +1,232 @@
+/*! Importação da fonte Oswald do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+/*! Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+/*! Estilos para o corpo da página */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../img/img.jpg') no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    animation: pageIn 0.6s cubic-bezier(.4, 0, .2, 1);
+}
+
+/*! Container do formulário */
+.container {
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgb(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    backdrop-filter: blur(10px);
+}
+
+/*! Título do formulário */
+.container h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+/*! Formulário */
+.input-box {
+    position: relative;
+    width: 100%;
+    margin: 30px 0;
+    height: 50px;
+}
+
+/*! Estilos dos inputs */
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgb(255, 255, 255, .2);
+    outline: none;
+    border-radius: 40px;
+    padding: 20px 45px 20px 20px;
+    font-size: 16px;
+    color: #fff;
+    transition: all 0.4s cubic-bezier(.4, 0, .2, 1);
+}
+
+/*! Placeholder */
+.input-box input::placeholder {
+    color: #d0c5c5;
+}
+
+/*! Ícones dentro dos inputs */
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: #f0e9e9;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+/*! Efeito de foco nos inputs */
+.input-box input:focus {
+    border-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    transform: scale(1.02);
+}
+
+/*! Container para "Lembrar-me" e "Esqueci minha senha" */
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -15px 0 15px;
+}
+
+/*! Estilos para o checkbox e link */
+.remember-forgot label input {
+    margin-right: 5px;
+    accent-color: #fff;
+}
+
+/*! Estilos para os links */
+.remember-forgot a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/*! Efeito hover nos links */
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+/*! Botão de login */
+.login {
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: 2px solid rgb(255, 255, 255, .2);
+    outline: none;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    cursor: pointer;
+    transition: all .3s ease;
+    margin-top: 20px;
+}
+
+/*! Efeito hover no botão de login */
+.login:hover {
+    background-color: transparent;
+    color: #ffffff;
+    border-color: #fff;
+    transition: 0.5s;
+    transform: translateY(-2px);
+    box-shadow: 5px 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/*! Estilos para o estado de loading do botão */
+.login.loading .btn-text {
+    opacity: 0.7;
+}
+
+.login.loading .loader {
+    display: inline-block;
+}
+
+/*! Link para criar conta */
+.register-link {
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+/*! Estilos para o link de registro */
+.register-link a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/*! Efeito hover no link de registro */
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/*! Loader de carregamento */
+.loader {
+    width: 18px;
+    height: 18px;
+    border: 3px solid rgba(255, 255, 255, .4);
+    border-top: 3px solid #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    display: none;
+}
+
+/*! Animação de rotação para o loader */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*! Animação de fade-in para a página */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*! Animação de entrada para a página */
+@keyframes pageIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+/*! Animação de fade-out para a página */
+.fade-out {
+    animation: pageOut 0.4s cubic-bezier(.4, 0, .2, 1) forwards;
+}
+
+/*! Animação de fade-out para a página */
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
+
+/*! Animação de saída para a página */
+@keyframes pageOut {
+    to {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+}
